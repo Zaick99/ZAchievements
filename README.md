@@ -7,12 +7,11 @@
 **A Steam achievement manager in one executable.**<br>
 No installer. No .NET runtime to install. No loose DLLs. Download, run, unlock.
 
-[![Latest release](https://img.shields.io/github/v/release/Zaick99/ZAchievements?style=flat-square&color=ff80c0)](https://github.com/Zaick99/ZAchievements/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Zaick99/ZAchievements/total?style=flat-square&color=ff80c0)](https://github.com/Zaick99/ZAchievements/releases)
-[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-ff80c0?style=flat-square)](https://github.com/Zaick99/ZAchievements/releases/latest)
-[![License](https://img.shields.io/github/license/Zaick99/ZAchievements?style=flat-square&color=ff80c0)](LICENSE.txt)
+<a href="https://github.com/Zaick99/ZAchievements/releases/latest"><img src="assets/readme/badge-release.svg" height="28" alt="Release 8.3.0"></a>
+<a href="https://github.com/Zaick99/ZAchievements/releases/latest"><img src="assets/readme/badge-windows.svg" height="28" alt="Windows 10 · 11"></a>
+<a href="LICENSE.txt"><img src="assets/readme/badge-license.svg" height="28" alt="zlib license"></a>
 
-[**⬇ Download ZAchievements.exe**](https://github.com/Zaick99/ZAchievements/releases/latest)
+<a href="https://github.com/Zaick99/ZAchievements/releases/latest"><img src="assets/readme/badge-download.svg" height="28" alt="Download ZAchievements.exe"></a>
 
 <img src="docs/library.png" width="880" alt="The library: every game you own, as cards you can search and filter">
 
